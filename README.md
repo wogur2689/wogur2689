@@ -117,6 +117,10 @@
 ![wogur2689's GitHub stats](https://github-readme-stats.vercel.app/api?username=wogur2689&show_icons=true&theme=merko)
 -->
 
+<h2 align="center">
+  최근에는 미래를 위한 새로운 방향 개척으로 인해 당분간 코딩에는 집중하지 못합니다.
+  코딩 관련해서는 메일 부탁 드립니다.
+</h2>
 <p align="center">
 <Strong>📧Email📧</Strong><br>wogur2689@naver.com<br>
 </p>
